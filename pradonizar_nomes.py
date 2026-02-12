@@ -13,6 +13,6 @@ with open('nomes_padronizados.txt','w', encoding='utf-8') as arquivo_saida:
         #3. Escrever os nomes convertidos no arquivo de saída
         #STRIP() remove os espaços em branco no início e no final da string
         #UPPER() converte a string para letras maiúsculas
-        arquivo_saida.write(nome.upper())  # Adiciona um caractere de nova linha após cada nome
+        arquivo_saida.write(nome.upper())
 
 print("Nomes atualizados foram salvos em 'nomes_padronizados.txt'")
